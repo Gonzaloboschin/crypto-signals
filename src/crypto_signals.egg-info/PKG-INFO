@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: crypto-signals
+Version: 0.1.0
+Summary: Señal COMPRAR/NO COMPRAR en Binance 1h con validación temporal
+Requires-Python: >=3.10
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: scikit-learn
+Requires-Dist: python-binance
+Requires-Dist: pyyaml
+Requires-Dist: python-dotenv
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: ruff; extra == "dev"
+Requires-Dist: black; extra == "dev"
+Requires-Dist: isort; extra == "dev"
+Requires-Dist: pre-commit; extra == "dev"

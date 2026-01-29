@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+src/crypto_signals/__init__.py
+src/crypto_signals/backtest.py
+src/crypto_signals/cli.py
+src/crypto_signals/features.py
+src/crypto_signals/io_binance.py
+src/crypto_signals/labeling.py
+src/crypto_signals.egg-info/PKG-INFO
+src/crypto_signals.egg-info/SOURCES.txt
+src/crypto_signals.egg-info/dependency_links.txt
+src/crypto_signals.egg-info/requires.txt
+src/crypto_signals.egg-info/top_level.txt

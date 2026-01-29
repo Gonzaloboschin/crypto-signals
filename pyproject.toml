@@ -1,0 +1,22 @@
+[project]
+name = "crypto-signals"
+version = "0.1.0"
+description = "Señal COMPRAR/NO COMPRAR en Binance 1h con validación temporal"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas",
+    "numpy",
+    "scikit-learn",
+    "python-binance",
+    "pyyaml",
+    "python-dotenv",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff", "black", "isort", "pre-commit"]
+
+[tool.black]
+line-length = 100
+
+[tool.ruff]
+line-length = 100

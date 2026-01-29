@@ -1,0 +1,6 @@
+symbol: "BTCUSDT"
+interval: "1h"
+start: "2 years ago UTC"
+horizon: 24
+cost_bps: 10
+tau_bps: 5

@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+python-binance
+pyyaml
+python-dotenv
+
+[dev]
+pytest
+ruff
+black
+isort
+pre-commit
